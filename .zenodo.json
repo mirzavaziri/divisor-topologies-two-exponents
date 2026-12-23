@@ -1,0 +1,12 @@
+{
+  "title": "Code and data for \"Divisor topologies on p^α q^β and p^α q^β r\"",
+  "upload_type": "software",
+  "description": "<p>Ancillary code and data for the paper \"Divisor topologies on p^α q^β and p^α q^β r\" by Madjid Mirzavaziri and Daniel Yaqubi. The programs count partial orders and preorders extending three chains; the scripts verify the closed forms for p^α q^β and p^α q^β r, the recurrence and the asymptotic constant for p^n q^n, and the agreement of the conjectured formulas with the tables in the data folder.</p>",
+  "creators": [
+    {"name": "Mirzavaziri, Madjid", "affiliation": "Department of Pure Mathematics, Ferdowsi University of Mashhad"},
+    {"name": "Yaqubi, Daniel", "affiliation": "Department of Computer Science, University of Torbat-e Jam"}
+  ],
+  "license": "MIT",
+  "access_right": "open",
+  "keywords": ["enumerative combinatorics", "finite topologies", "divisor topologies", "posets", "lattice paths", "generating functions"]
+}
