@@ -1,5 +1,7 @@
 # Divisor topologies on p^α q^β and p^α q^β r: code and data
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25581900.svg)](https://doi.org/10.5281/zenodo.25581900)
+
 Ancillary files for the paper
 
 > M. Mirzavaziri and D. Yaqubi, *Divisor topologies on p^α q^β and p^α q^β r*, preprint, 2026.
@@ -53,6 +55,11 @@ The formulas for k = 2 and k = 3 (Conjectures 9.2 and 9.3) are **conjectures**: 
 | `brute_force.txt` | output of `enum3.c` |
 
 Every file begins with a comment line that explains its format.
+
+## How to cite
+
+M. Mirzavaziri and D. Yaqubi, *Code and data for "Divisor topologies on p^α q^β and p^α q^β r"*, version 1.0.0,
+Zenodo, 2026, https://doi.org/10.5281/zenodo.25581900
 
 ## License
 
